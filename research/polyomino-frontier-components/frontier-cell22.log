@@ -1,0 +1,41 @@
+box=1x1 subsets=2 connected_tight=1
+box=2x1 subsets=4 connected_tight=1
+box=2x3 subsets=64 connected_tight=15
+box=3x3 subsets=512 connected_tight=111
+box=3x4 subsets=4096 connected_tight=649
+box=4x4 subsets=65536 connected_tight=7943
+width=1 completed
+width=2 completed
+width=3 completed
+width=4 completed
+width=5 completed
+width=6 completed
+width=7 completed
+width=8 completed
+width=9 completed
+width=10 completed
+width=11 completed
+order=1 fixed=1
+order=2 fixed=2
+order=3 fixed=6
+order=4 fixed=19
+order=5 fixed=63
+order=6 fixed=216
+order=7 fixed=760
+order=8 fixed=2725
+order=9 fixed=9910
+order=10 fixed=36446
+order=11 fixed=135268
+order=12 fixed=505861
+order=13 fixed=1903890
+order=14 fixed=7204874
+order=15 fixed=27394666
+order=16 fixed=104592937
+order=17 fixed=400795844
+order=18 fixed=1540820542
+order=19 fixed=5940738676
+order=20 fixed=22964779660
+order=21 fixed=88983512783
+order=22 fixed=345532572678
+reason=all requested orders and six direct box checks completed
+elapsed_seconds=31.664

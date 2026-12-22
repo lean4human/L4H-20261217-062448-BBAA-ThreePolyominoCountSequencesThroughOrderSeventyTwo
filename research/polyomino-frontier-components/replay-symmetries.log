@@ -1,0 +1,13 @@
+order=1 counts=(1, 1, 1)
+order=2 counts=(2, 1, 1)
+order=3 counts=(6, 2, 2)
+order=4 counts=(19, 7, 5)
+order=5 counts=(63, 18, 12)
+order=6 counts=(216, 60, 35)
+order=7 counts=(760, 196, 108)
+order=8 counts=(2725, 704, 369)
+order=9 counts=(9910, 2500, 1285)
+order=10 counts=(36446, 9189, 4655)
+Order 10 free orbit sizes and counts: [(2, 9), (4, 185), (8, 4461)].
+Stopping reason: all three columns checked through order ten.
+Elapsed seconds: 1.005
